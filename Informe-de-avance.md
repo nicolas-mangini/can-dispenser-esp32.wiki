@@ -20,7 +20,7 @@ Crear una instancia de amazon (completado)
 
 Problemas e interrogantes: 
 
-- ` `Se presentaron problemas con la versión de Node y debido a paquetes productos se creó una nueva instancia de cero. 
+- Se presentaron problemas con la versión de Node y debido a paquetes productos se creó una nueva instancia de cero. 
 - Problemas instalando la base de datos, mediante docker, se optó por dejar de utilizar esta herramienta
 - Dudas respecto al mecanismo para soltar latas
 - Dudas a la hora de pensar cómo implementar la escritura automática en la base de datos al recibir/enviar mensajes a través del broker. 
