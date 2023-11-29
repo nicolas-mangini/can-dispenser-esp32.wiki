@@ -61,18 +61,18 @@ Consiste en un diagrama donde se representan todas las partes principales que co
 ![image](https://github.com/nicolas-mangini/can-dispenser-esp32/assets/72108522/99023945-5283-4ac0-9f75-86d8e3a9aa35)
 
 ### Descripción individual de los elementos
-- ESP32: El ESP32 es un microcontrolador versátil y potente que desempeña un papel crucial en el proyecto del dispensador de latas. Funciona como el cerebro del sistema, el código del script, los actuadores y la comunicación con la nube. Con capacidades inalámbricas, el ESP32 también nos permite la conectividad Wi-Fi, facilitando la comunicación remota y la integración con servicios en la nube. 
+- <ins>ESP32:</ins> El ESP32 es un microcontrolador versátil y potente que desempeña un papel crucial en el proyecto del dispensador de latas. Funciona como el cerebro del sistema, el código del script, los actuadores y la comunicación con la nube. Con capacidades inalámbricas, el ESP32 también nos permite la conectividad Wi-Fi, facilitando la comunicación remota y la integración con servicios en la nube. 
 
-- Push Button: El botón pulsador (Push Button) cumple una función esencial en la interacción usuario-máquina. Permite a los usuarios realizar acciones específicas, como solicitar una lata. Su simplicidad y facilidad de uso hacen que sea una interfaz realmente intuitiva para los usuarios. 
+- <ins>Push Button:</ins> El botón pulsador (Push Button) cumple una función esencial en la interacción usuario-máquina. Permite a los usuarios realizar acciones específicas, como solicitar una lata. Su simplicidad y facilidad de uso hacen que sea una interfaz realmente intuitiva para los usuarios. 
 5
 
-- 2 LEDs: Los LEDs (Light Emitting Diodes) tienen una doble función en el proyecto. Actuar como indicadores visuales para los usuarios, mostrando información sobre el estado de la máquina (por ejemplo, disponibilidad de productos). Además, pueden utilizarse como herramientas de diagnóstico para señalar posibles problemas de cableado o estados específicos del sistema. 
+- <ins>2 LEDs:</ins> Los LEDs (Light Emitting Diodes) tienen una doble función en el proyecto. Actuar como indicadores visuales para los usuarios, mostrando información sobre el estado de la máquina (por ejemplo, disponibilidad de productos). Además, pueden utilizarse como herramientas de diagnóstico para señalar posibles problemas de cableado o estados específicos del sistema. 
 
-- Buzzer: El buzzer agrega una dimensión auditiva al proyecto. Puede utilizarse para proporcionar retroalimentación audible a los usuarios, indicando, por ejemplo, que su solicitud ha sido procesada o alertando sobre eventos importantes. Su capacidad para transmitir información mediante sonidos complementa las señales visuales proporcionadas por los LEDs. 
+- <ins>Buzzer:</ins> El buzzer agrega una dimensión auditiva al proyecto. Puede utilizarse para proporcionar retroalimentación audible a los usuarios, indicando, por ejemplo, que su solicitud ha sido procesada o alertando sobre eventos importantes. Su capacidad para transmitir información mediante sonidos complementa las señales visuales proporcionadas por los LEDs. 
 
-- Matriz LED: La matriz LED es un componente visual clave en el proyecto. Se utiliza para mostrar información detallada sobre el stock de productos, brindando a los usuarios una representación clara de la disponibilidad del stock. La matriz LED nos presenta datos de manera gráfica, como números o patrones, mejorando así la experiencia visual del usuario. 
+- <ins>Matriz LED:</ins> La matriz LED es un componente visual clave en el proyecto. Se utiliza para mostrar información detallada sobre el stock de productos, brindando a los usuarios una representación clara de la disponibilidad del stock. La matriz LED nos presenta datos de manera gráfica, como números o patrones, mejorando así la experiencia visual del usuario. 
 
-- Servo: El servo es un actuador esencial para el mecanismo de dispensación de latas. Se utiliza para controlar el mecanismo que permite la salida controlada de las latas. Su capacidad para realizar movimientos precisos y controlados garantiza una dispensación eficiente y precisa de los productos. 
+- <ins>Servo:</ins> El servo es un actuador esencial para el mecanismo de dispensación de latas. Se utiliza para controlar el mecanismo que permite la salida controlada de las latas. Su capacidad para realizar movimientos precisos y controlados garantiza una dispensación eficiente y precisa de los productos. 
 
 Estos componentes, en conjunto, proporcionan una interfaz completa y eficaz entre el usuario y la máquina expendedora, ofreciendo funcionalidades clave como la solicitud de productos, la visualización del stock y la retroalimentación auditiva, intuitiva y visual para mejorar la experiencia global del usuario. 
 
