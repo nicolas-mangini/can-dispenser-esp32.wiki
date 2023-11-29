@@ -28,7 +28,8 @@ Los requisitos de nuestro proyecto describen los servicios y elementos que el mi
 ## Hitos del Proyecto y tareas completadas: 
 - Creación de instancias en Amazon. 
 - Configuración de acceso a las instancias mediante SSH. 
-- Instalación de un broker MQTT (Mosquitto) en la instancia principal. ● Creación y configuración de una segunda instancia. 
+- Instalación de un broker MQTT (Mosquitto) en la instancia principal.
+- Creación y configuración de una segunda instancia. 
 - Instalación de MongoDB en la segunda instancia. 
 - Desarrollo y prueba exitosa de un script Node que suscribe tópicos y guarda datos en la base de datos. 
 - Generación de clave y certificado para la CA falsa, así como para el servidor Mosquitto. ● Configuración y certificación del servidor y cliente MQTT. 
