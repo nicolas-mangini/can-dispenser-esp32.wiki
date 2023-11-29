@@ -1,0 +1,1 @@
+- Automatically initiate Node.js script within the MongoDB instance upon the startup of the server.
