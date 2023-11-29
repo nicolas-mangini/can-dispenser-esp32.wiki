@@ -64,7 +64,6 @@ Consiste en un diagrama donde se representan todas las partes principales que co
 - <ins>ESP32:</ins> El ESP32 es un microcontrolador versátil y potente que desempeña un papel crucial en el proyecto del dispensador de latas. Funciona como el cerebro del sistema, el código del script, los actuadores y la comunicación con la nube. Con capacidades inalámbricas, el ESP32 también nos permite la conectividad Wi-Fi, facilitando la comunicación remota y la integración con servicios en la nube. 
 
 - <ins>Push Button:</ins> El botón pulsador (Push Button) cumple una función esencial en la interacción usuario-máquina. Permite a los usuarios realizar acciones específicas, como solicitar una lata. Su simplicidad y facilidad de uso hacen que sea una interfaz realmente intuitiva para los usuarios. 
-5
 
 - <ins>2 LEDs:</ins> Los LEDs (Light Emitting Diodes) tienen una doble función en el proyecto. Actuar como indicadores visuales para los usuarios, mostrando información sobre el estado de la máquina (por ejemplo, disponibilidad de productos). Además, pueden utilizarse como herramientas de diagnóstico para señalar posibles problemas de cableado o estados específicos del sistema. 
 
