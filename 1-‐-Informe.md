@@ -45,7 +45,8 @@ Los requisitos de nuestro proyecto describen los servicios y elementos que el mi
 Crear una máquina expendedora utilizando prácticas de IoT, específicamente una máquina de latas con control de stock mediante una base de datos MongoDB. Además, mostrar el stock en una matriz LED y permitir a los usuarios suscribirse mediante MQTT para realizar peticiones a la máquina. 
 
 ## Problemas y Desafíos Superados
-- <ins>Problemas con la versión de Node y paquetes defectuosos:</ins> Creación de una nueva instancia. Esto involucró una reinstalación limpia de Node y la replicación de configuraciones, asegurando así un entorno estable para el desarrollo y la ejecución del proyecto. 
+#### Problemas con la versión de Node y paquetes defectuosos
+Creación de una nueva instancia. Esto involucró una reinstalación limpia de Node y la replicación de configuraciones, asegurando así un entorno estable para el desarrollo y la ejecución del proyecto. 
 - <ins>Dificultades con la instalación de la base de datos mediante Docker:</ins> Se optó por otra solución. 
 - <ins>Interrogantes sobre el mecanismo para soltar latas:</ins> Impresión de materiales y elementos para el dispensador en una impresora 3D. 
 - <ins>Implementación de escritura automática en la base de datos:</ins> Una implementación e integración de back y front mediante un script de python para el registro de datos.
