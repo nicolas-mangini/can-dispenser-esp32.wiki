@@ -13,8 +13,9 @@ Los requisitos de nuestro proyecto describen los servicios y elementos que el mi
 - Temas: Definición de temas (topics) MQTT para diversos tipos de intercambio de datos, como actualizar la existencia de productos y el dispensado de la máquina. 
 
 ## Plataforma en la Nube
-- Servicio en la Nube: Uso de plataforma en la nube, AWS puntualmente, para el almacenamiento, procesamiento y gestión de datos. 
-Panel de Control para los Usuarios: 
+- Servicio en la Nube: Uso de plataforma en la nube, AWS puntualmente, para el almacenamiento, procesamiento y gestión de datos.
+
+## Panel de Control para los Usuarios
 - Determinación de categorías de usuarios: Cualquier usuario anónimo suscrito al broker accede a la máquina expendedora. 
 - Interfaz Web: Disponemos de un panel de control basado en la web accesible desde navegadores y dispositivos móviles. 
 - Monitoreo en Tiempo Real: Se muestra el estado en tiempo real de la máquina y la disponibilidad de los productos. 
