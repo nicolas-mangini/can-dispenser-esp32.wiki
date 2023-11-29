@@ -40,3 +40,13 @@ Los requisitos de nuestro proyecto describen los servicios y elementos que el mi
 
 ## Definición general del Proyecto
 Crear una máquina expendedora utilizando prácticas de IoT, específicamente una máquina de latas con control de stock mediante una base de datos MongoDB. Además, mostrar el stock en una matriz LED y permitir a los usuarios suscribirse mediante MQTT para realizar peticiones a la máquina. 
+
+## Problemas y Desafíos Superados: 
+- Problemas con la versión de Node y paquetes defectuosos: Creación de una nueva instancia. Esto involucró una reinstalación limpia de Node y la replicación de configuraciones, asegurando así un entorno estable para el desarrollo y la ejecución del proyecto. 
+- Dificultades con la instalación de la base de datos mediante Docker: Se optó por otra solución. 
+- Interrogantes sobre el mecanismo para soltar latas: Impresión de materiales y elementos para el dispensador en una impresora 3D. 
+- Implementación de escritura automática en la base de datos: Una implementación e integración de back y front mediante un script de python para el registro de datos. ● Escala del proyecto para agregar más máquinas expendedoras o manejar un aumento significativo en el tráfico: Concluimos que esto puede lograrse mediante la implementación de una arquitectura distribuida, implicando a la replicación y coordinación de instancias, así como el uso de servicios en la nube para manejar el aumento de tráfico y la adición de nuevas máquinas expendedoras. 
+- Integración de compuerta de dispensación de latas con el sistema de control: La integración de la compuerta con el sistema de control se logra mediante protocolos de comunicación estándar a través del MQTT. La compuerta es controlada por publicaciones y suscripciones desde la interfaz de usuario. 
+- Protocolos o tecnologías utilizadas: En el proyecto utilizamos varios protocolos y tecnologías para garantizar la conectividad, comunicación y funcionalidad del sistema. Entre ellas MQTT, cifrado TLS, AWS IoT, MongoDB y PlatformIO. Colaborando de manera sinérgica para crear un sistema integral que garantice la conectividad segura, la comunicación eficiente y el manejo de datos en tiempo real. 
+- Uso de interfaz de usuario: La implementación de una interfaz de usuario nos resultó altamente beneficiosa. Los usuarios tienen una experiencia intuitiva para monitorear el estado de la máquina, verificar el stock, realizar pedidos y recibir notificaciones. Esta misma está implementada en una interfaz web. 
+
