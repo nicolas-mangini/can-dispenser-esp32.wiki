@@ -50,3 +50,26 @@ Crear una máquina expendedora utilizando prácticas de IoT, específicamente un
 - Protocolos o tecnologías utilizadas: En el proyecto utilizamos varios protocolos y tecnologías para garantizar la conectividad, comunicación y funcionalidad del sistema. Entre ellas MQTT, cifrado TLS, AWS IoT, MongoDB y PlatformIO. Colaborando de manera sinérgica para crear un sistema integral que garantice la conectividad segura, la comunicación eficiente y el manejo de datos en tiempo real. 
 - Uso de interfaz de usuario: La implementación de una interfaz de usuario nos resultó altamente beneficiosa. Los usuarios tienen una experiencia intuitiva para monitorear el estado de la máquina, verificar el stock, realizar pedidos y recibir notificaciones. Esta misma está implementada en una interfaz web. 
 
+## Arquitectura del proyecto: 
+### Diagrama del proyecto: Consiste en un diagrama donde se representan todas las partes principales que componen el proyecto. Este mismo proyecta la organización y la relación entre los elementos que la componen: 
+
+[DIAGRAMA]
+
+### Descripción individual de los elementos
+- ESP32: El ESP32 es un microcontrolador versátil y potente que desempeña un papel crucial en el proyecto del dispensador de latas. Funciona como el cerebro del sistema, el código del script, los actuadores y la comunicación con la nube. Con capacidades inalámbricas, el ESP32 también nos permite la conectividad Wi-Fi, facilitando la comunicación remota y la integración con servicios en la nube. 
+
+- Push Button: El botón pulsador (Push Button) cumple una función esencial en la interacción usuario-máquina. Permite a los usuarios realizar acciones específicas, como solicitar una lata. Su simplicidad y facilidad de uso hacen que sea una interfaz realmente intuitiva para los usuarios. 
+5
+
+- 2 LEDs: Los LEDs (Light Emitting Diodes) tienen una doble función en el proyecto. Actuar como indicadores visuales para los usuarios, mostrando información sobre el estado de la máquina (por ejemplo, disponibilidad de productos). Además, pueden utilizarse como herramientas de diagnóstico para señalar posibles problemas de cableado o estados específicos del sistema. 
+
+- Buzzer: El buzzer agrega una dimensión auditiva al proyecto. Puede utilizarse para proporcionar retroalimentación audible a los usuarios, indicando, por ejemplo, que su solicitud ha sido procesada o alertando sobre eventos importantes. Su capacidad para transmitir información mediante sonidos complementa las señales visuales proporcionadas por los LEDs. 
+
+- Matriz LED: La matriz LED es un componente visual clave en el proyecto. Se utiliza para mostrar información detallada sobre el stock de productos, brindando a los usuarios una representación clara de la disponibilidad del stock. La matriz LED nos presenta datos de manera gráfica, como números o patrones, mejorando así la experiencia visual del usuario. 
+
+- Servo: El servo es un actuador esencial para el mecanismo de dispensación de latas. Se utiliza para controlar el mecanismo que permite la salida controlada de las latas. Su capacidad para realizar movimientos precisos y controlados garantiza una dispensación eficiente y precisa de los productos. 
+
+Estos componentes, en conjunto, proporcionan una interfaz completa y eficaz entre el usuario y la máquina expendedora, ofreciendo funcionalidades clave como la solicitud de productos, la visualización del stock y la retroalimentación auditiva, intuitiva y visual para mejorar la experiencia global del usuario. 
+
+## Conclusion
+El presente proyecto de Internet de las cosas (IoT) busca proporcionar a los participantes una inmersión práctica en la concepción, desarrollo e implementación de un sistema avanzado de máquina expendedora. Mediante la integración de tecnologías de comunicación en la nube, así como el almacenamiento y análisis de datos, se busca dotar a los participantes de conocimientos significativos en relación con las aplicaciones y desafíos que caracterizan el ámbito del IoT en situaciones del mundo real. La implementación del panel de control destinado a los usuarios, por su parte, facilitará una gestión y monitoreo fluidos e intuitivos, enriqueciendo la experiencia global del usuario. 
