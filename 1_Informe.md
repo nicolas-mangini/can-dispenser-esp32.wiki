@@ -53,7 +53,7 @@ Crear una máquina expendedora utilizando prácticas de IoT, específicamente un
 ## Arquitectura del proyecto: 
 ### Diagrama del proyecto: Consiste en un diagrama donde se representan todas las partes principales que componen el proyecto. Este mismo proyecta la organización y la relación entre los elementos que la componen: 
 
-[DIAGRAMA]
+![image](https://github.com/nicolas-mangini/can-dispenser-esp32/assets/72108522/99023945-5283-4ac0-9f75-86d8e3a9aa35)
 
 ### Descripción individual de los elementos
 - ESP32: El ESP32 es un microcontrolador versátil y potente que desempeña un papel crucial en el proyecto del dispensador de latas. Funciona como el cerebro del sistema, el código del script, los actuadores y la comunicación con la nube. Con capacidades inalámbricas, el ESP32 también nos permite la conectividad Wi-Fi, facilitando la comunicación remota y la integración con servicios en la nube. 
