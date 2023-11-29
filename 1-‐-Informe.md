@@ -7,8 +7,9 @@ Los requisitos de nuestro proyecto describen los servicios y elementos que el mi
 ### Hardware
 - Dispenser: Un dispenser físico impreso en 3D que dispensa latas. 
 - Microcontrolador: ESP32 para interfaz con sensores, actuadores y gestión de la comunicación. 
-- Actuadores: Servo para dispensar productos, indicadores LED. 
-- Conectividad: Módulo ESP32 con Wi-Fi para conectar el microcontrolador a la nube. Sistema de broker en la Nube: 
+- Actuadores: Servo para dispensar productos e indicadores LED. 
+- Conectividad: Módulo ESP32 con Wi-Fi para conectar el microcontrolador a la nube.
+### Sistema de broker en la Nube
 - Broker MQTT: Configuración de un broker de mosquitto para facilitar la comunicación entre la máquina expendedora y la plataforma en la nube. 
 - Temas: Definición de temas (topics) MQTT para diversos tipos de intercambio de datos, como actualizar la existencia de productos y el dispensado de la máquina. 
 
@@ -23,7 +24,8 @@ Los requisitos de nuestro proyecto describen los servicios y elementos que el mi
 
 ### Seguridad y Privacidad
 - Comunicación Segura: Implementación de cifrado TLS para la comunicación segura entre la máquina expendedora y la nube. 
-- Cifrado de Datos: Cifrar datos sensibles en reposo y durante la transmisión. 3. Consideraciones de Privacidad: Garantizar que los datos del usuario sean anónimos y se manejen con consideraciones de privacidad. 
+- Cifrado de Datos: Cifrar datos sensibles en reposo y durante la transmisión.
+- Consideraciones de Privacidad: Garantizar que los datos del usuario sean anónimos y se manejen con consideraciones de privacidad. 
 
 ## Hitos del Proyecto y tareas completadas: 
 - Creación de instancias en Amazon. 
@@ -32,11 +34,12 @@ Los requisitos de nuestro proyecto describen los servicios y elementos que el mi
 - Creación y configuración de una segunda instancia. 
 - Instalación de MongoDB en la segunda instancia. 
 - Desarrollo y prueba exitosa de un script Node que suscribe tópicos y guarda datos en la base de datos. 
-- Generación de clave y certificado para la CA falsa, así como para el servidor Mosquitto. ● Configuración y certificación del servidor y cliente MQTT. 
-- Configuración del proyecto con platform.IO para generar tópicos de suscripción y manejo de stock. 
+- Generación de clave y certificado para la CA falsa, así como para el servidor Mosquitto.
+- Configuración y certificación del servidor y cliente MQTT. 
+- Configuración del proyecto con platformIO para generar tópicos de suscripción y manejo de stock. 
 - Configuración del programa para guardar mensajes de manejo de stock en la base de datos. 
 - Programa para mostrar el stock en la matriz LED. 
-- Desarrollo de dispositivo para dispensar latas mediante una compuerta.
+- Desarrollo de dispositivo para dispensar latas mediante una mecanismo impreso en 3D.
 
 ## Definición general del Proyecto
 Crear una máquina expendedora utilizando prácticas de IoT, específicamente una máquina de latas con control de stock mediante una base de datos MongoDB. Además, mostrar el stock en una matriz LED y permitir a los usuarios suscribirse mediante MQTT para realizar peticiones a la máquina. 
@@ -45,7 +48,8 @@ Crear una máquina expendedora utilizando prácticas de IoT, específicamente un
 - Problemas con la versión de Node y paquetes defectuosos: Creación de una nueva instancia. Esto involucró una reinstalación limpia de Node y la replicación de configuraciones, asegurando así un entorno estable para el desarrollo y la ejecución del proyecto. 
 - Dificultades con la instalación de la base de datos mediante Docker: Se optó por otra solución. 
 - Interrogantes sobre el mecanismo para soltar latas: Impresión de materiales y elementos para el dispensador en una impresora 3D. 
-- Implementación de escritura automática en la base de datos: Una implementación e integración de back y front mediante un script de python para el registro de datos. ● Escala del proyecto para agregar más máquinas expendedoras o manejar un aumento significativo en el tráfico: Concluimos que esto puede lograrse mediante la implementación de una arquitectura distribuida, implicando a la replicación y coordinación de instancias, así como el uso de servicios en la nube para manejar el aumento de tráfico y la adición de nuevas máquinas expendedoras. 
+- Implementación de escritura automática en la base de datos: Una implementación e integración de back y front mediante un script de python para el registro de datos.
+- Escala del proyecto para agregar más máquinas expendedoras o manejar un aumento significativo en el tráfico: Concluimos que esto puede lograrse mediante la implementación de una arquitectura distribuida, implicando a la replicación y coordinación de instancias, así como el uso de servicios en la nube para manejar el aumento de tráfico y la adición de nuevas máquinas expendedoras. 
 - Integración de compuerta de dispensación de latas con el sistema de control: La integración de la compuerta con el sistema de control se logra mediante protocolos de comunicación estándar a través del MQTT. La compuerta es controlada por publicaciones y suscripciones desde la interfaz de usuario. 
 - Protocolos o tecnologías utilizadas: En el proyecto utilizamos varios protocolos y tecnologías para garantizar la conectividad, comunicación y funcionalidad del sistema. Entre ellas MQTT, cifrado TLS, AWS IoT, MongoDB y PlatformIO. Colaborando de manera sinérgica para crear un sistema integral que garantice la conectividad segura, la comunicación eficiente y el manejo de datos en tiempo real. 
 - Uso de interfaz de usuario: La implementación de una interfaz de usuario nos resultó altamente beneficiosa. Los usuarios tienen una experiencia intuitiva para monitorear el estado de la máquina, verificar el stock, realizar pedidos y recibir notificaciones. Esta misma está implementada en una interfaz web. 
