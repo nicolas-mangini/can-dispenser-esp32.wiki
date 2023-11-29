@@ -37,3 +37,6 @@ Los requisitos de nuestro proyecto describen los servicios y elementos que el mi
 - Configuración del programa para guardar mensajes de manejo de stock en la base de datos. 
 - Programa para mostrar el stock en la matriz LED. 
 - Desarrollo de dispositivo para dispensar latas mediante una compuerta.
+
+## Definición general del Proyecto
+Crear una máquina expendedora utilizando prácticas de IoT, específicamente una máquina de latas con control de stock mediante una base de datos MongoDB. Además, mostrar el stock en una matriz LED y permitir a los usuarios suscribirse mediante MQTT para realizar peticiones a la máquina. 
