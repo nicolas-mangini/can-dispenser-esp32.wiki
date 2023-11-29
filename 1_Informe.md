@@ -21,4 +21,7 @@ Los requisitos de nuestro proyecto describen los servicios y elementos que el mi
 - Monitoreo en Tiempo Real: Se muestra el estado en tiempo real de la máquina y la disponibilidad de los productos. 
 - Funciones de Control: Permitimos a los usuarios activar la dispensación de productos de forma remota. Mientras que otro tipo de usuarios es capaz de verificar la existencia de stock y ajustar la configuración de la máquina expendedora. 
 
+### Seguridad y Privacidad
+- Comunicación Segura: Implementación de cifrado TLS para la comunicación segura entre la máquina expendedora y la nube. 
+- Cifrado de Datos: Cifrar datos sensibles en reposo y durante la transmisión. 3. Consideraciones de Privacidad: Garantizar que los datos del usuario sean anónimos y se manejen con consideraciones de privacidad. 
 
