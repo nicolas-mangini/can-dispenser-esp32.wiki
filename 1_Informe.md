@@ -4,7 +4,7 @@
 ## Definición y especificación de requerimientos
 Los requisitos de nuestro proyecto describen los servicios y elementos que el mismo ofrece y las restricciones asociadas a su funcionamiento, es decir, las propiedades o restricciones que se deben satisfacer han sido determinadas de forma precisa. Entre estos requisitos enumeramos por secciones a cada uno
 
-## Hardware
+### Hardware
 - Dispenser: Un dispenser físico impreso en 3D que dispensa latas. 
 - Microcontrolador: ESP32 para interfaz con sensores, actuadores y gestión de la comunicación. 
 - Actuadores: Servo para dispensar productos, indicadores LED. 
@@ -12,10 +12,10 @@ Los requisitos de nuestro proyecto describen los servicios y elementos que el mi
 - Broker MQTT: Configuración de un broker de mosquitto para facilitar la comunicación entre la máquina expendedora y la plataforma en la nube. 
 - Temas: Definición de temas (topics) MQTT para diversos tipos de intercambio de datos, como actualizar la existencia de productos y el dispensado de la máquina. 
 
-## Plataforma en la Nube
+### Plataforma en la Nube
 - Servicio en la Nube: Uso de plataforma en la nube, AWS puntualmente, para el almacenamiento, procesamiento y gestión de datos.
 
-## Panel de Control para los Usuarios
+### Panel de Control para los Usuarios
 - Determinación de categorías de usuarios: Cualquier usuario anónimo suscrito al broker accede a la máquina expendedora. 
 - Interfaz Web: Disponemos de un panel de control basado en la web accesible desde navegadores y dispositivos móviles. 
 - Monitoreo en Tiempo Real: Se muestra el estado en tiempo real de la máquina y la disponibilidad de los productos. 
