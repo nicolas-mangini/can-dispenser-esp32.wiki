@@ -26,13 +26,13 @@ Los requisitos de nuestro proyecto describen los servicios y elementos que el mi
 - Cifrado de Datos: Cifrar datos sensibles en reposo y durante la transmisión. 3. Consideraciones de Privacidad: Garantizar que los datos del usuario sean anónimos y se manejen con consideraciones de privacidad. 
 
 ## Hitos del Proyecto y tareas completadas: 
-● Creación de instancias en Amazon. 
-● Configuración de acceso a las instancias mediante SSH. 
-● Instalación de un broker MQTT (Mosquitto) en la instancia principal. ● Creación y configuración de una segunda instancia. 
-● Instalación de MongoDB en la segunda instancia. 
-● Desarrollo y prueba exitosa de un script Node que suscribe tópicos y guarda datos en la base de datos. 
-● Generación de clave y certificado para la CA falsa, así como para el servidor Mosquitto. ● Configuración y certificación del servidor y cliente MQTT. 
-● Configuración del proyecto con platform.IO para generar tópicos de suscripción y manejo de stock. 
-● Configuración del programa para guardar mensajes de manejo de stock en la base de datos. 
-● Programa para mostrar el stock en la matriz LED. 
-● Desarrollo de dispositivo para dispensar latas mediante una compuerta.
+- Creación de instancias en Amazon. 
+- Configuración de acceso a las instancias mediante SSH. 
+- Instalación de un broker MQTT (Mosquitto) en la instancia principal. ● Creación y configuración de una segunda instancia. 
+- Instalación de MongoDB en la segunda instancia. 
+- Desarrollo y prueba exitosa de un script Node que suscribe tópicos y guarda datos en la base de datos. 
+- Generación de clave y certificado para la CA falsa, así como para el servidor Mosquitto. ● Configuración y certificación del servidor y cliente MQTT. 
+- Configuración del proyecto con platform.IO para generar tópicos de suscripción y manejo de stock. 
+- Configuración del programa para guardar mensajes de manejo de stock en la base de datos. 
+- Programa para mostrar el stock en la matriz LED. 
+- Desarrollo de dispositivo para dispensar latas mediante una compuerta.
