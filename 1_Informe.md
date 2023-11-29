@@ -51,7 +51,8 @@ Crear una máquina expendedora utilizando prácticas de IoT, específicamente un
 - Uso de interfaz de usuario: La implementación de una interfaz de usuario nos resultó altamente beneficiosa. Los usuarios tienen una experiencia intuitiva para monitorear el estado de la máquina, verificar el stock, realizar pedidos y recibir notificaciones. Esta misma está implementada en una interfaz web. 
 
 ## Arquitectura del proyecto: 
-### Diagrama del proyecto: Consiste en un diagrama donde se representan todas las partes principales que componen el proyecto. Este mismo proyecta la organización y la relación entre los elementos que la componen: 
+### Diagrama del proyecto
+Consiste en un diagrama donde se representan todas las partes principales que componen el proyecto. Este mismo proyecta la organización y la relación entre los elementos que la componen: 
 
 ![image](https://github.com/nicolas-mangini/can-dispenser-esp32/assets/72108522/99023945-5283-4ac0-9f75-86d8e3a9aa35)
 
